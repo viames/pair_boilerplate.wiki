@@ -19,7 +19,11 @@ When done, press the Start button in the `Developer` module default view.
 
 <img src="https://github.com/viames/Pair_example/wiki/files/developer-start.png" width="240">
 
-This list shows all the tables not linked to any ActiveRecord class of your web project. Selecting the creation of only the Class or the whole module starts the wizard.
+This list shows all the tables not linked to any ActiveRecord class of your web project.
+
+<img src="https://github.com/viames/Pair_example/wiki/files/tables-list.png" width="480">
+
+Selecting the creation of only the Class or the whole module starts the wizard.
 
 <img src="https://github.com/viames/Pair_example/wiki/files/developer-wizard.png" width="480">
 
